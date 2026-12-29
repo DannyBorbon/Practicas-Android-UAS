@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "650494837753",
+    "project_id": "practica15notificaciones",
+    "storage_bucket": "practica15notificaciones.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:650494837753:android:6eb766c7a05110ef95b328",
+        "android_client_info": {
+          "package_name": "com.example.practica15notificaciones"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBN_f4eW34B6fZ-f2-QBGeHmWV6z1-9aFs"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
